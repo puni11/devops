@@ -1,4 +1,4 @@
-'use client'
+
 import Link from "next/link";
 import { Inter } from "next/font/google";
 
@@ -34,7 +34,7 @@ export default function Footer() {
 
         {/* Row 3: copyright */}
         <div className="flex flex-col items-center gap-2 border-t border-white/15 pt-5 text-xs md:flex-row md:justify-between">
-          <p>© {new Date().getFullYear()} Grras Solutions. All rights reserved.</p>
+        <p>© 2026 Grras Solutions. All rights reserved.</p>
           <Link href="https://grras.com/privacy-policy/" target="_blank" className="hover:text-white">Privacy Policy</Link>
         </div>
       </div>
